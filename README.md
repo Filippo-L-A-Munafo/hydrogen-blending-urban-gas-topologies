@@ -65,18 +65,18 @@ hydrogen-blending-urban-gas-topologies/
 
 ### Prerequisites
 - Python **3.10+**
-- Open-source hydraulic solver [`GasNetSim`](https://github.com/flamunafo/GasNetSim)
+- Open-source hydraulic solver [`GasNetSim`](https://github.com/Filippo-L-A-Munafo/GasNetSim)
 - Open-source benchmark solver [`Pandapipes`](https://www.pandapipes.org/) (`v0.14.0+`)
 
 ### Installation
 ```bash
-git clone https://github.com/flamunafo/hydrogen-blending-urban-gas-topologies.git
+git clone https://github.com/Filippo-L-A-Munafo/hydrogen-blending-urban-gas-topologies.git
 cd hydrogen-blending-urban-gas-topologies
 python -m venv .venv
 # Linux/macOS: source .venv/bin/activate
 # Windows:     .venv\Scripts\activate
 pip install -r requirements.txt
-pip install git+https://github.com/flamunafo/GasNetSim.git
+pip install git+https://github.com/Filippo-L-A-Munafo/GasNetSim.git
 ```
 
 *(If you use a local clone of `GasNetSim`, you can alternatively set `GASNETSIM_PATH=/path/to/GasNetSim`.)*

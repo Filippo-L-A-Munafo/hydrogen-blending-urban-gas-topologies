@@ -1,0 +1,6 @@
+Blend_Scenario,H2_vol_pct,Density_kg_m3,Relative_Density_d,HHV_MJ_Sm3,Wobbe_Index_MJ_Sm3,Molar_Mass_g_mol,Compressibility_Z,Viscosity_uPa_s,Regulatory_Compliance
+Pure NG,0.0,0.7757,0.6441,42.16,52.53,18.3,0.99751,10.155,Fully Compliant
+Current Standard,2.0,0.7618,0.6325,41.57,52.27,17.97,0.99761,10.143,Fully Compliant
+Intermediate,10.0,0.7063,0.5865,39.22,51.22,16.67,0.99803,10.093,Fully Compliant
+Density Limit,13.92,0.6791,0.5639,38.07,50.7,16.03,0.99823,10.067,Active Boundary (d >= 0.555)
+Future Target,20.0,0.637,0.5289,36.29,49.89,15.04,0.99851,10.022,Non-Compliant (d < 0.555)

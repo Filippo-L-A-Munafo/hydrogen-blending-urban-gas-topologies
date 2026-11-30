@@ -1,0 +1,67 @@
+{
+  "dataset_title": "Sanitized Urban Gas Distribution Topologies and Seasonal ARERA Demand Profiles for Hydrogen Blending Simulations",
+  "manuscript_title": "Numerical Study of Hydrogen Blending in Real Urban Gas Distribution Networks: Effects of Topology, Elevation, and Seasonal Demand",
+  "authors": [
+    "Filippo Luca Alberto Munaf\u00f2",
+    "Ben Alex Baby",
+    "Marco Beccali",
+    "Marco Ferraro"
+  ],
+  "anonymization_note": "Customer-level identifiers and absolute WGS84 GPS coordinates have been removed. Region 2 spatial layout is provided in anonymized local metric coordinates (x_rel_m, y_rel_m) relative to the district centroid.",
+  "reference_conditions": {
+    "temperature_K": 288.15,
+    "atmospheric_pressure_Pa": 101325.0,
+    "inlet_gauge_pressure_Pa": 30000.0,
+    "statutory_h2_limit_vol_fraction": 0.1392
+  },
+  "files": {
+    "data/region_1/demand_autumn_mw.csv": {
+      "bytes": 7387,
+      "sha256": "5cec1db79039eb80ee158140884cacc7c3b79a62e334816cd99fbf059c039e82"
+    },
+    "data/region_1/demand_spring_mw.csv": {
+      "bytes": 7359,
+      "sha256": "ef6eb12b917bbe267eafcf36f3eddb531ad6274f40ce93c409049019a49b4bc2"
+    },
+    "data/region_1/demand_summer_mw.csv": {
+      "bytes": 7410,
+      "sha256": "c013de1567646ff089950bae8add3cae61b98be81b39e5d17aa766c25e8effe2"
+    },
+    "data/region_1/demand_winter_mw.csv": {
+      "bytes": 7113,
+      "sha256": "5d313149fd5adc467cb9c8bb045044127d7aa7ce8e8d1636dacd7d8c6a29d04a"
+    },
+    "data/region_1/nodes.csv": {
+      "bytes": 1006,
+      "sha256": "bdde8758376ad6ab84ff45d5361ccacff55c1277ca3c024386d64506eda3ea3b"
+    },
+    "data/region_1/pipelines.csv": {
+      "bytes": 672,
+      "sha256": "7573f36f999f1fc688397c43c82eeda13f066c7319afca270446c88034e25d79"
+    },
+    "data/region_2/demand_autumn_mw.csv": {
+      "bytes": 18634,
+      "sha256": "4340c351bd7c5fc1478092520437294298fa8d8bd0bb779c7493c813de65bf24"
+    },
+    "data/region_2/demand_spring_mw.csv": {
+      "bytes": 18593,
+      "sha256": "9d83bd793f34ab3293983ed5940418017ccdd7927fe829a9543f5585784fcbab"
+    },
+    "data/region_2/demand_summer_mw.csv": {
+      "bytes": 18716,
+      "sha256": "b5331174347a8b98c4dad016e7949169cbb975ee2a34ddc8f533c1e1ed0fc02c"
+    },
+    "data/region_2/demand_winter_mw.csv": {
+      "bytes": 18560,
+      "sha256": "2d9a765e5861267f83b302347c06ec93a508a040a38dbe248d5939c11a6534c8"
+    },
+    "data/region_2/nodes.csv": {
+      "bytes": 3291,
+      "sha256": "6cfe72b912ca756dd75e434e954bbde1b907ef28b4350fe5d241f6bd7d67bfc6"
+    },
+    "data/region_2/pipelines.csv": {
+      "bytes": 2174,
+      "sha256": "ac3443d13239cbe451be02af723d254285265edd908489aa43a1c3aeb2479bd3"
+    }
+  }
+}

@@ -1,11 +1,11 @@
-# Numerical Study of Hydrogen Blending in Real Urban Gas Distribution Networks
+# Study of Hydrogen Blending in Real Urban Gas Distribution Networks
 
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE)
 [![Data License: CC BY 4.0](https://img.shields.io/badge/Data%20License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 
 Reproducibility package (sanitized network datasets, ARERA seasonal load profiles, thermodynamic scripts, quasi-dynamic `GasNetSim` simulations, and `Pandapipes` ASME V&V 20 cross-validation) accompanying the manuscript:
 
-> **Numerical Study of Hydrogen Blending in Real Urban Gas Distribution Networks: Effects of Topology, Elevation, and Seasonal Demand**  
+> **Study of Hydrogen Blending in Real Urban Gas Distribution Networks: Effects of Topology, Elevation, and Seasonal Demand**  
 > **Authors:** Filippo Luca Alberto Munafò\*, Ben Alex Baby, Marco Beccali, Marco Ferraro  
 > **Target Journal:** *International Journal of Hydrogen Energy* (Elsevier)  
 > **Corresponding Author:** F.L.A. Munafò (`filippolucaalberto.munafo@unipa.it`)
@@ -107,7 +107,7 @@ If you use these datasets or scripts in your research, please cite:
 ```bibtex
 @article{Munafo2026HydrogenTopologies,
   author  = {Munaf{\`o}, Filippo Luca Alberto and Baby, Ben Alex and Beccali, Marco and Ferraro, Marco},
-  title   = {Numerical Study of Hydrogen Blending in Real Urban Gas Distribution Networks: Effects of Topology, Elevation, and Seasonal Demand},
+  title   = {Study of Hydrogen Blending in Real Urban Gas Distribution Networks: Effects of Topology, Elevation, and Seasonal Demand},
   journal = {International Journal of Hydrogen Energy},
   year    = {2026},
   note    = {Submitted manuscript}

@@ -106,7 +106,7 @@ If you use these datasets or scripts in your research, please cite:
 
 ```bibtex
 @article{Munafo2026HydrogenTopologies,
-  author  = {Munaf{\`o}, Filippo Luca Alberto and Baby, Ben Alex and Beccali, Marco and Ferraro, Marco},
+  author  = {Munafò, Filippo Luca Alberto and Baby, Ben Alex and Beccali, Marco and Ferraro, Marco},
   title   = {Assessment of Hydrogen Blending in Real Urban Gas Distribution Networks: Effects of Topology, Elevation, and Seasonal Demand},
   journal = {International Journal of Hydrogen Energy},
   year    = {2026},

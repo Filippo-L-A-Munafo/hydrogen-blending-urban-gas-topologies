@@ -5,4 +5,4 @@ matplotlib>=3.8.0
 networkx>=3.2.0
 pandapipes>=0.14.0
 # Install GasNetSim from GitHub:
-# git+https://github.com/Filippo-L-A-Munafo/GasNetSim.git
+# git+https://github.com/Filippo-L-A-Munafo/GasNetSim-Enhanced.git
